@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Business Website</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Line Icons -->
+  <link href="https://cdn.lineicons.com/2.0/LineIcons.css" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f9fafb;
+      color: #1f2937;
+    }
+
+    /* ===== Navbar ===== */
+    .navbar {
+      background: linear-gradient(90deg, #6366f1, #22c55e);
+    }
+
+    .navbar .nav-link,
+    .navbar .navbar-brand {
+      color: #ffffff !important;
+      font-weight: 500;
+    }
+
+    body::before {
+      content: "";
+      display: block;
+      height: 80px;
+    }
+
+    /* ===== Hero ===== */
+    .hero-section {
+      background: linear-gradient(135deg, #6366f1, #ec4899);
+      color: #ffffff;
+      padding: 140px 0 160px;
+    }
+
+    .hero-section h1 {
+      font-weight: 800;
+    }
+
+    /* ===== Feature ===== */
+    .feature-section {
+      padding: 100px 0;
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+    }
+
+    .single-feature {
+      background: linear-gradient(180deg, #f0f9ff, #ffffff);
+      padding: 45px 30px;
+      text-align: center;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+      height: 100%;
+    }
+
+    .single-feature:hover {
+      transform: translateY(-8px);
+    }
+
+    .single-feature .icon {
+      font-size: 42px;
+      color: #6366f1;
+      margin-bottom: 18px;
+    }
+
+    /* ===== About ===== */
+    .about-section {
+      background: linear-gradient(135deg, #22c55e, #06b6d4);
+      color: #ffffff;
+      padding: 120px 0;
+    }
+
+    /* ===== Contact ===== */
+    .contact-section {
+      padding: 120px 0;
+      background: linear-gradient(135deg, #ec4899, #f97316);
+      color: #ffffff;
+    }
+
+    .contact-card {
+      background: rgba(255,255,255,0.15);
+      padding: 50px;
+      border-radius: 24px;
+      backdrop-filter: blur(8px);
+    }
+
+    .contact-section h2,
+    .contact-section p {
+      color: #ffffff;
+    }
+
+    .form-control {
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .btn-main {
+      background: linear-gradient(90deg, #22c55e, #14b8a6);
+      color: #ffffff;
+      border-radius: 999px;
+      padding: 14px 38px;
+      border: none;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .btn-main:hover {
+      background: linear-gradient(90deg, #16a34a, #0d9488);
+      color: #ffffff;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #111827;
+      color: #ffffff;
+      padding: 20px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar navbar-expand-lg fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">MyProject</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feature">Feature</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<section id="home" class="hero-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h1>Designing Digital Experiences That Matter</h1>
+        <p class="mt-3 mb-4">We build modern, responsive and user-focused web solutions for growing businesses.</p>
+        <a href="#contact" class="btn btn-main">Get Started</a>
+      </div>
+      <div class="col-lg-6 text-center">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&q=80" class="img-fluid rounded" alt="Hero">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Feature ===== -->
+<section id="feature" class="feature-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2>Specializing In</h2>
+      <p>Our core strengths that drive success</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="single-feature">
+          <div class="icon"><i class="lni lni-vector"></i></div>
+          <h5>UI / UX Design</h5>
+          <p>Clean and intuitive interfaces focused on users.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="single-feature">
+          <div class="icon"><i class="lni lni-code-alt"></i></div>
+          <h5>Web Development</h5>
+          <p>Scalable, secure and high-performance websites.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="single-feature">
+          <div class="icon"><i class="lni lni-stats-up"></i></div>
+          <h5>Business Strategy</h5>
+          <p>Data-driven decisions to accelerate growth.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about" class="about-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900&q=80" class="img-fluid rounded" alt="About">
+      </div>
+      <div class="col-lg-6">
+        <h2>Why Choose Us</h2>
+        <p class="mt-3">We combine creativity, technology, and strategy to deliver meaningful digital experiences.</p>
+        <ul>
+          <li>✔ Modern design approach</li>
+          <li>✔ Mobile-first development</li>
+          <li>✔ Reliable and transparent process</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2>Get in Touch</h2>
+      <p>Let’s build something amazing together</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-9">
+        <div class="contact-card">
+          <form>
+            <div class="row">
+              <div class="col-md-6 mb-4">
+                <input type="text" class="form-control" placeholder="Your Name" required>
+              </div>
+              <div class="col-md-6 mb-4">
+                <input type="email" class="form-control" placeholder="Your Email" required>
+              </div>
+              <div class="col-md-12 mb-4">
+                <input type="text" class="form-control" placeholder="Subject">
+              </div>
+              <div class="col-md-12 mb-4">
+                <textarea class="form-control" rows="6" placeholder="Tell us about your idea"></textarea>
+              </div>
+              <div class="col-md-12 text-center">
+                <button class="btn btn-main btn-lg px-5">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <p class="mb-0">© 2025 MyProject. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
